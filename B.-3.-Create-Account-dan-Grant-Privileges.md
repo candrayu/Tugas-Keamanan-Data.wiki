@@ -11,12 +11,25 @@ Contoh perintah SQL untuk membuat akun `candraayu` dan memberikan akses tertentu
 
 ```sql
 CREATE USER 'candraayu'@'localhost' IDENTIFIED BY 'Candrayu28';
-GRANT SELECT, INSERT, UPDATE ON *.* TO 'candraayu'@'localhost';
+```
+```sql
+SHOW CREATE USER 'candraayu'@'localhost';
 ```
 
+```sql
+GRANT SELECT, INSERT, UPDATE ON *.* TO 'candraayu'@'localhost';
+```
+```sql
+SHOW GRANTS FOR 'candraayu'@'localhost';
+```
 Untuk akun andra:
 
 ```sql
 CREATE USER 'andra'@'localhost' IDENTIFIED BY 'andra123';
+```
+```sql
 GRANT ALL PRIVILEGES ON *.* TO *.* TO 'andra'@'localhost';
+```
+```sql
+SHOW GRANTS FOR 'andra'@'localhost';
 ```
