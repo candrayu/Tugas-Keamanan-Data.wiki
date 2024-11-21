@@ -19,3 +19,15 @@ Untuk akun andra:
 ```sql
 CREATE USER 'andra'@'localhost' IDENTIFIED BY 'andra123';
 ```
+
+```sql
+SHOW CREATE USER 'andra'@'localhost';
+```
+
+```sql
+GRANT ALL PRIVILEGES ON *.* TO *.* TO 'andra'@'localhost';
+```
+
+```sql
+SHOW GRANTS FOR 'andra'@'localhost';
+```
