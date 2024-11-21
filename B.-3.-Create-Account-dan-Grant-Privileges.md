@@ -18,5 +18,4 @@ Untuk akun andra:
 
 ```sql
 CREATE USER 'andra'@'localhost' IDENTIFIED BY 'andra123';
-GRANT ALL PRIVILEGES ON *.* TO *.* TO 'andra'@'localhost';
 ```
