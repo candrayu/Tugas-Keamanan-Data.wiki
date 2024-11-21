@@ -26,7 +26,7 @@ Mari kita lihat bagaimana cara mencabut hak akses dari dua pengguna yang sudah a
 Jika ingin mencabut **semua hak akses** yang dimiliki oleh `candraayu` pada seluruh database, perintah yang digunakan adalah:
 
 ```sql
-REVOKE ALL PRIVILEGES ON *.* FROM 'candraayu'@'localhost';
+REVOKE SELECT, INSERT ON *.* FROM 'candraayu'@'localhost';
 ```
 
 Perintah ini akan mencabut **semua privilege** yang dimiliki oleh pengguna `candraayu` di seluruh database.
@@ -46,7 +46,7 @@ Ini hanya akan mencabut hak akses `UPDATE` dan `DELETE` untuk `candraayu` pada d
 Jika ingin mencabut hak akses `SELECT` dan `INSERT` dari pengguna `andra` pada seluruh database:
 
 ```sql
-REVOKE SELECT, INSERT ON *.* FROM 'andra'@'localhost';
+REVOKE ALL PRIVILEGES ON *.* 'andra'@'localhost';
 ```
 
 Perintah ini mencabut hak akses `SELECT` dan `INSERT` yang dimiliki oleh `andra` di seluruh database.
