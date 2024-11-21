@@ -34,7 +34,11 @@ Perintah ini akan mencabut **semua privilege** yang dimiliki oleh pengguna `cand
 #### 2. **Mencabut Hak Akses Tertentu dari `candraayu`**
 
 Misalkan Anda ingin mencabut hak akses `UPDATE` dan `DELETE` pada database tertentu (misalnya `shop_db`):
-
+akses ke shop_db
+```sql
+GRANT ALL PRIVILEGES ON shop_db.* TO 'candraayu'@'localhost' IDENTIFIED BY 'password_anda'; 
+```
+menghapus akses
 ```sql
 REVOKE UPDATE, DELETE ON shop_db.* FROM 'candraayu'@'localhost';
 ```
