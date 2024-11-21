@@ -17,7 +17,7 @@ Berikut adalah hasil capture yang saya ambil:
 
 ![Screenshot](https://github.com/candrayu/Tugas-Keamanan-Data/blob/main/mysql__version.jpg)
 
-- Jika MySQL terinstal dengan benar, Anda akan melihat output yang menunjukkan versi MySQL yang terinstal, seperti:
+- Jika MySQL terinstal dengan benar, akan terlihat output yang menunjukkan versi MySQL yang terinstal, seperti:
   ```
   mysql Ver 8.0.XX for Win64 on x86_64 (MySQL Community Server - GPL)
   ```
@@ -30,7 +30,7 @@ mysql -u root -p --port 2807
 ```
 namun jika belum pernah mengubah port maka tidak perlu menggunakan `--port` cukup dengan comand `mysql -u root -p`
 
-- Masukkan password yang telah Anda atur selama instalasi. Jika berhasil, Anda akan melihat prompt MySQL, yang menandakan bahwa instalasi berhasil.
+- Masukkan password yang telah diatur selama instalasi. Jika berhasil, akan terlihat prompt MySQL, yang menandakan bahwa instalasi berhasil.
 
 ### Hasil Capture
 
