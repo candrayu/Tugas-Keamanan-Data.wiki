@@ -2,7 +2,7 @@
 
 MySQL mendukung berbagai **pluggable authentication plugins**, yang memungkinkan konfigurasi otentikasi menggunakan berbagai metode hashing password dan sistem otentikasi lainnya. Dengan menggunakan plugin otentikasi yang tepat, keamanan sistem MySQL dapat ditingkatkan. Dua plugin otentikasi yang sering digunakan adalah **mysql_native_password** dan **caching_sha2_password**.
 
-Pada bagian ini, dijelaskan cara menggunakan plugin otentikasi ini dan bagaimana mengonfigurasi akun pengguna yang sudah ada, seperti `candraayu` dan `andra`, untuk menggunakan metode otentikasi yang berbeda.
+Pada bagian ini, dijelaskan cara menggunakan plugin otentikasi ini dan bagaimana mengonfigurasi akun pengguna yang sudah ada, seperti `yuchan` dan `orang1`, untuk menggunakan metode otentikasi yang berbeda.
 
 ### 1. **Plugin Otentikasi `mysql_native_password`**
 
@@ -10,26 +10,26 @@ Plugin **mysql_native_password** menggunakan algoritma hashing MD5 untuk passwor
 
 #### Contoh Menggunakan `mysql_native_password` saat Membuat Akun
 
-Untuk membuat akun pengguna baru `candraayu` dengan plugin **mysql_native_password**:
+Untuk membuat akun pengguna baru `yuchan` dengan plugin **mysql_native_password**:
 
 ```sql
-CREATE USER 'candraayu'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Candrayu28';
+CREATE USER 'yuchan'@'localhost' IDENTIFIED WITH mysql_native_password BY 'yuchan123';
 ```
 
 Penjelasan:
-- **'candraayu'@'localhost'**: Nama pengguna `candraayu` yang hanya bisa login dari host `localhost`.
+- **'yuchan'@'localhost'**: Nama pengguna `yuchan` yang hanya bisa login dari host `localhost`.
 - **IDENTIFIED WITH mysql_native_password**: Menggunakan plugin otentikasi `mysql_native_password`.
-- **BY 'Candrayu28'**: Password yang digunakan adalah `Candrayu28`.
+- **BY 'yuchan123'**: Password yang digunakan adalah `yuchan123`.
 
-#### Mengubah Plugin Otentikasi untuk `candraayu`
+#### Mengubah Plugin Otentikasi untuk `yuchan`
 
-Jika akun `candraayu` sudah ada dan ingin mengubah plugin otentikasi yang digunakan menjadi `mysql_native_password`, gunakan perintah berikut:
+Jika akun `yuchan` sudah ada dan ingin mengubah plugin otentikasi yang digunakan menjadi `mysql_native_password`, gunakan perintah berikut:
 
 ```sql
-ALTER USER 'candraayu'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Candrayu28';
+ALTER USER 'yuchan'@'localhost' IDENTIFIED WITH mysql_native_password BY 'yuchan123';
 ```
 
-Ini akan mengganti plugin otentikasi yang digunakan oleh `candraayu` menjadi `mysql_native_password` dengan password `Candrayu28`.
+Ini akan mengganti plugin otentikasi yang digunakan oleh `yuchan` menjadi `mysql_native_password` dengan password `yuchan123`.
 
 ### 2. **Plugin Otentikasi `caching_sha2_password`**
 
@@ -37,63 +37,63 @@ Plugin **caching_sha2_password** adalah metode otentikasi yang lebih aman dan le
 
 #### Contoh Menggunakan `caching_sha2_password` saat Membuat Akun
 
-Untuk membuat akun pengguna baru `andra` dengan plugin **caching_sha2_password**:
+Untuk membuat akun pengguna baru `orang1` dengan plugin **caching_sha2_password**:
 
 ```sql
-CREATE USER 'andra'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'andra123';
+CREATE USER 'orang1'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'orang123';
 ```
 
 Penjelasan:
-- **'andra'@'localhost'**: Nama pengguna `andra` yang hanya bisa login dari host `localhost`.
+- **'orang1'@'localhost'**: Nama pengguna `orang1` yang hanya bisa login dari host `localhost`.
 - **IDENTIFIED WITH caching_sha2_password**: Menggunakan plugin otentikasi `caching_sha2_password`.
-- **BY 'andra123'**: Password yang digunakan adalah `andra123`.
+- **BY 'orang123'**: Password yang digunakan adalah `orang123`.
 
-#### Mengubah Plugin Otentikasi untuk `andra`
+#### Mengubah Plugin Otentikasi untuk `orang1`
 
-Jika ingin mengubah plugin otentikasi untuk akun `andra` menjadi `caching_sha2_password`, gunakan perintah berikut:
+Jika ingin mengubah plugin otentikasi untuk akun `orang1` menjadi `caching_sha2_password`, gunakan perintah berikut:
 
 ```sql
-ALTER USER 'andra'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'andra123';
+ALTER USER 'orang1'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'orang123';
 ```
 
-Ini akan mengganti plugin otentikasi yang digunakan oleh `andra` menjadi `caching_sha2_password` dengan password `andra123`.
+Ini akan mengganti plugin otentikasi yang digunakan oleh `orang1` menjadi `caching_sha2_password` dengan password `orang123`.
 
 ### 3. **Memeriksa Plugin Otentikasi yang Digunakan**
 
 Untuk memeriksa plugin otentikasi yang digunakan oleh akun pengguna tertentu, bisa menggunakan query berikut:
 
 ```sql
-SELECT user, host, plugin FROM mysql.user WHERE user IN ('candraayu', 'andra');
+SELECT user, host, plugin FROM mysql.user WHERE user IN ('yuchan', 'orang1');
 ```
 
-Perintah ini akan menampilkan plugin otentikasi yang sedang digunakan oleh pengguna `candraayu` dan `andra`.
+Perintah ini akan menampilkan plugin otentikasi yang sedang digunakan oleh pengguna `yuchan` dan `orang1`.
 
 ### 4. **Verifikasi Pengaturan dengan `SHOW CREATE USER`**
 
-Juga bisa memverifikasi pengaturan akun pengguna, termasuk plugin otentikasi, dengan perintah `SHOW CREATE USER`. Berikut cara melakukannya untuk `candraayu` dan `andra`:
+Juga bisa memverifikasi pengaturan akun pengguna, termasuk plugin otentikasi, dengan perintah `SHOW CREATE USER`. Berikut cara melakukannya untuk `yuchan` dan `orang1`:
 
-#### Untuk `candraayu`:
+#### Untuk `yuchan`:
 
 ```sql
-SHOW CREATE USER 'candraayu'@'localhost';
+SHOW CREATE USER 'yuchan'@'localhost';
 ```
 
 Hasilnya mungkin akan menunjukkan plugin otentikasi yang digunakan:
 
 ```sql
-CREATE USER 'candraayu'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Candrayu28';
+CREATE USER 'yuchan'@'localhost' IDENTIFIED WITH mysql_native_password BY 'yuchan';
 ```
 
-#### Untuk `andra`:
+#### Untuk `orang1`:
 
 ```sql
-SHOW CREATE USER 'andra'@'localhost';
+SHOW CREATE USER 'orang1'@'localhost';
 ```
 
 Hasilnya akan menunjukkan plugin otentikasi yang digunakan, seperti:
 
 ```sql
-CREATE USER 'andra'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'andra123';
+CREATE USER 'orang1'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'orang123';
 ```
 
 ### Kesimpulan
