@@ -42,6 +42,11 @@
 ```bash
 mysql --version
 ```
+### Hasil Capture
+
+Berikut adalah hasil capture yang saya ambil:
+
+![Screenshot](mysql__version.jpg)
 
 - Jika MySQL terinstal dengan benar, Anda akan melihat output yang menunjukkan versi MySQL yang terinstal, seperti:
   ```
