@@ -101,4 +101,3 @@ CREATE USER 'andra'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'andra1
 MySQL menyediakan berbagai plugin otentikasi yang dapat digunakan untuk meningkatkan keamanan basis data. Dengan menggunakan plugin seperti **mysql_native_password** untuk kompatibilitas dengan sistem lama atau **caching_sha2_password** untuk keamanan yang lebih tinggi, dapat memilih metode otentikasi yang paling sesuai untuk aplikasi atau lingkungan kerja. Perintah seperti `CREATE USER` dan `ALTER USER` memungkinkan menetapkan atau mengubah plugin otentikasi untuk akun pengguna di MySQL dengan mudah.
 
 Dengan memverifikasi plugin yang digunakan dengan `SHOW GRANTS` atau `SHOW CREATE USER`, bisa memastikan akun pengguna dilindungi dengan metode otentikasi yang tepat.
-```
