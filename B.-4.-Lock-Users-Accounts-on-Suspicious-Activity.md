@@ -18,7 +18,7 @@ SHOW CREATE USER 'demo_user'@'localhost';
 Jika ingin menonaktifkan penguncian pada akun pengguna, cukup gunakan perintah `ALTER USER` untuk menghapus pengaturan penguncian:
 
 ```sql
-ALTER USER 'demo_user'@'localhost' FAILED_LOGIN_ATTEMPTS 2 PASSWORD_LOCK_TIME 5;
+ALTER USER 'demo_user'@'localhost' FAILED_LOGIN_ATTEMPTS 2 PASSWORD_LOCK_TIME 2;
 ```
 
 ### Catatan Tambahan
