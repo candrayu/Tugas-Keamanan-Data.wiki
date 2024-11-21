@@ -26,10 +26,10 @@ Penjelasan:
 Jika akun `yuchan` sudah ada dan ingin mengubah plugin otentikasi yang digunakan menjadi `mysql_native_password`, gunakan perintah berikut:
 
 ```sql
-ALTER USER 'yuchan'@'localhost' IDENTIFIED WITH mysql_native_password BY 'yuchan123';
+ALTER USER 'yuchan'@'localhost' IDENTIFIED WITH mysql_native_password BY 'yuchan456';
 ```
 
-Ini akan mengganti plugin otentikasi yang digunakan oleh `yuchan` menjadi `mysql_native_password` dengan password `yuchan123`.
+Ini akan mengganti plugin otentikasi yang digunakan oleh `yuchan` menjadi `mysql_native_password` dengan password `yuchan456`.
 
 ### 2. **Plugin Otentikasi `caching_sha2_password`**
 
@@ -53,7 +53,7 @@ Penjelasan:
 Jika ingin mengubah plugin otentikasi untuk akun `orang1` menjadi `caching_sha2_password`, gunakan perintah berikut:
 
 ```sql
-ALTER USER 'orang1'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'orang123';
+ALTER USER 'orang1'@'localhost' IDENTIFIED WITH caching_sha2_password BY 'orang456';
 ```
 
 Ini akan mengganti plugin otentikasi yang digunakan oleh `orang1` menjadi `caching_sha2_password` dengan password `orang123`.
